@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Skills - My Portfolio</title>
+    <meta content="List of my technical and professional skills" name="description">
+    <meta content="skills, programming, technology, expertise" name="keywords">
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+    <style>
+        .skills-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            margin-bottom: 30px;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            border: 1px solid #e0e0e0;
+        }
+
+        .skills-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .skills-card h4 {
+            color: #212529;
+            font-weight: 700;
+        }
+
+        .skills-card ul {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 15px;
+        }
+
+        .skills-card ul li {
+            position: relative;
+            margin-bottom: 10px;
+            padding-left: 25px;
+        }
+        
+        .skills-card ul li::before {
+            content: "\f26a"; /* Bootstrap Icons check circle */
+            font-family: "bootstrap-icons";
+            font-size: 1rem;
+            color: #1a73e8; /* A nice blue color */
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        .card-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #e9ecef;
+            margin-right: 25px;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+
+<body class="index-page">
+
+    <!-- ======= Header / Sidebar ======= -->
+    <header id="header" class="header dark-background d-flex flex-column">
+        <i class="header-toggle d-xl-none bi bi-list"></i>
+
+        <div class="profile-img">
+            <img src="assets/img/pfp ko.jpg" alt="Profile Picture" class="img-fluid rounded-circle">
+        </div>
+
+        <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+            <h1 class="sitename">Myles Nadine</h1>
+        </a>
+
+        <div class="social-links text-center">
+            <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/mylesmanalastas" class="linkedin"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+        <!-- ======= Navigation ======= -->
+        <nav id="navmenu" class="navmenu">
+            <ul>
+                <li><a href="index.html"><i class="bi bi-house navicon"></i> Home</a></li>
+                <li><a href="education.html"><i class="bi bi-book navicon"></i> Education</a></li>
+                <li><a href="experience.html"><i class="bi bi-briefcase navicon"></i> Experience</a></li>
+                <li><a href="skills.html" class="active"><i class="bi bi-lightbulb navicon"></i> Skills</a></li>
+                <li><a href="certification.html"><i class="bi bi-award navicon"></i> Certifications</a></li>
+                <li><a href="advocacy.html"><i class="bi bi-people navicon"></i> Advocacy</a></li>
+                <li><a href="portfolio.html"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+                <li><a href="contact.html"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ======= Main ======= -->
+    <main class="main">
+
+        <!-- Page Title -->
+        <div class="page-title dark-background">
+            <div class="container d-lg-flex justify-content-between align-items-center">
+                <h1 class="mb-2 mb-lg-0">Skills</h1>
+                <nav class="breadcrumbs">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li class="current">Skills</li>
+                    </ol>
+                </nav>
+            </div>
+        </div><!-- End Page Title -->
+
+        <!-- ======= Skills Section ======= -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-title" data-aos="fade-up">
+                    <h2>Skills</h2>
+                    <p>A list of my technical skills and competencies.</p>
+                </div>
+
+                <div class="row">
+
+                    <!-- ===== Programming Languages Card ===== -->
+                    <div class="col-lg-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+                        <div class="skills-card w-100 d-flex align-items-center">
+                            <div class="card-icon">
+                                <!-- Change icon as needed -->
+                                <i class="bi bi-code-slash" style="font-size: 3rem;"></i>
+                            </div>
+                            <div>
+                                <!-- Change this to your skill category title -->
+                                <h4>Programming Languages</h4>
+                                <ul>
+                                    <!-- Add your skills here -->
+                                    <li>Python</li>
+                                    <li>SQL</li>
+                                    <li>R Language</li>
+                                    <li>C++</li>
+                                    <li>PHP</li>
+                                    <li>Java</li>
+                                    <li>HTML/CSS</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ===== Frameworks & Libraries Card ===== -->
+                    <div class="col-lg-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
+                        <div class="skills-card w-100 d-flex align-items-center">
+                            <div class="card-icon">
+                                <!-- Change icon as needed -->
+                                <i class="bi bi-box-seam" style="font-size: 3rem;"></i>
+                            </div>
+                            <div>
+                                <!-- Change this to your skill category title -->
+                                <h4>Frameworks & Libraries</h4>
+                                <ul>
+                                    <!-- Add your skills here -->
+                                    <li>YOLOv8</li>
+                                    <li>TensorFlow</li>
+                                    <li>Pandas</li>
+                                    <li>Keras</li>
+                                    <li>Matplotlib</li>
+                                    <li>PyTorch</li>
+                                    <li>NumPy</li>
+                                    <li>Scikit‑learn</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                
+                    <!-- ===== Tools & Technologies Card ===== -->
+                    <div class="col-lg-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
+                        <div class="skills-card w-100 d-flex align-items-center">
+                            <div class="card-icon">
+                                <!-- Change icon as needed -->
+                                <i class="bi bi-tools" style="font-size: 3rem;"></i>
+                            </div>
+                            <div>
+                                <!-- Change this to your skill category title -->
+                                <h4>Tools & Technologies</h4>
+                                <ul> 
+                                    <!-- Add your skills here -->
+                                    <li>VS Code</li>
+                                    <li>Jupyter Notebook</li>
+                                    <li>Google Colab</li>
+                                    <li>Power BI</li>
+                                    <li>Tableau</li>
+                                    <li>Snowflake</li>
+                                    <li>SAP</li>
+                                    <li>Roboflow</li>
+                                    <li>Android Studio</li>
+                                    <li>Figma</li>
+                                    <li>Oracle APEX</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ===== Design Skills Card (Example) ===== -->
+                    <div class="col-lg-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="400">
+                        <div class="skills-card w-100 d-flex align-items-center">
+                            <div class="card-icon">
+                                <!-- Change icon as needed -->
+                                <i class="bi bi-palette" style="font-size: 3rem;"></i>
+                            </div>
+                            <div>
+                                <!-- Change this to your skill category title -->
+                                <h4>Languages</h4>
+                                <ul>
+                                    <!-- Add your skills here -->
+                                    <li>English (Professional Proficiency)</li>
+                                    <li> Filipino (Native Proficiency)</li>
+                                    
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div><!-- End row -->
+            </div>
+        </section><!-- End Skills Section -->
+
+    </main>
+
+    <!-- ======= Footer ======= -->
+    <footer id="footer" class="footer position-relative light-background">
+        <div class="container">
+            <div class="copyright text-center">
+                <p>© <span>Copyright</span> <strong class="px-1 sitename">Myles Nadine Manalastas</strong> <span>All Rights Reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+        <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/typed.js/typed.umd.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
